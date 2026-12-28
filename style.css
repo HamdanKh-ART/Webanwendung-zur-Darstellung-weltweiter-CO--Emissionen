@@ -1,0 +1,133 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f6f5;
+    color: #333;
+}
+
+header, footer {
+    background-color: #205b40;
+    color: white;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+header nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 25px;
+    padding: 0;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+}
+
+main {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+}
+
+aside {
+    width: 200px;
+    flex-shrink: 0;
+    background-color: #e0ede5;
+    padding: 18px;
+}
+
+aside ul {
+    list-style: none;
+    padding: 0;
+}
+
+aside li {
+    margin-bottom: 12px;
+}
+
+aside a {
+    color: #205b40;
+    text-decoration: none;
+}
+
+.inhalt {
+    flex: 1;
+    min-width: 0;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #205b40;
+    font-size: 24px;
+}
+
+table {
+    width: 95%;
+    border-collapse: collapse;
+    margin: 15px auto;
+    font-size: 15px;
+}
+
+th, td {
+    border-bottom: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: #205b40;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #edf3ef;
+}
+
+.filter, .sortierung {
+    margin-bottom: 12px;
+}
+
+input, select {
+    padding: 8px;
+    border: 1px solid #ccc;
+}
+
+footer {
+    text-align: center;
+    font-size: 14px;
+}
+
+footer p {
+    margin-bottom: 6px;
+}
+
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+        padding: 12px;
+    }
+
+    aside {
+        width: 100%;
+    }
+
+    table {
+        width: 100%;
+        font-size: 13px;
+    }
+
+    header h1, h2 {
+        font-size: 21px;
+    }
+}

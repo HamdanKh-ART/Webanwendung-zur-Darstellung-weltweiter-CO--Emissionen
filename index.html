@@ -1,0 +1,148 @@
+
+
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CO₂-Footprint</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1><span class="logo">🌳</span> CO₂-Footprint</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#startseite">Startseite</a></li>
+            <li><a href="#emissionen">CO₂-Emissionen</a></li>
+            <li><a href="#ueber-uns">Über uns</a></li>
+        </ul>
+    </nav>
+
+    <label for="schreibrichtung">Schreibrichtung:</label>
+    <select id="schreibrichtung">
+        <option value="ltr">LTR - Links nach rechts</option>
+        <option value="rtl">RTL - Rechts nach links</option>
+    </select>
+</header>
+
+<main>
+
+    <aside>
+        <nav aria-label="Lokale Navigation">
+            <h2>Menü</h2>
+            <ul>
+                <li><a href="#startseite">Übersicht</a></li>
+                <li><a href="#emissionen">Emissionsdaten</a></li>
+                <li><a href="#klimaschutz">Klimaschutz</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <div class="inhalt">
+
+        <section id="startseite">
+            <h2>Willkommen bei CO₂-Footprint</h2>
+            <p>Hier finden Sie Informationen über die
+            CO₂-Emissionen verschiedener Länder und Unternehmen.</p>
+        </section>
+
+        <section id="emissionen">
+            <h2>CO₂-Emissionen weltweit</h2>
+
+            <div class="filter">
+                <label for="landFilter">Land:</label>
+                <input type="text" id="landFilter" class="form-control" placeholder="Land eingeben">
+
+                <label for="unternehmenFilter">Unternehmen:</label>
+                <input type="text" id="unternehmenFilter" class="form-control" placeholder="Unternehmen eingeben">
+            </div>
+
+            <div class="sortierung">
+                <label for="sortierung">Sortieren nach:</label>
+                <select id="sortierung" class="form-select">
+                    <option value="standard">Bitte auswählen</option>
+                    <option value="land">Land (A-Z)</option>
+                    <option value="unternehmen">Unternehmen (A-Z)</option>
+                </select>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table-sm">
+                    <thead>
+                        <tr>
+                            <th>Land</th>
+                            <th>Unternehmen</th>
+                            <th>CO₂-Emissionen (t/Jahr)</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+    <tr>
+        <td>Deutschland</td>
+        <td>Unternehmen A</td>
+        <td>120.000</td>
+    </tr>
+    <tr>
+        <td>Italien</td>
+        <td>Unternehmen B</td>
+        <td>85.000</td>
+    </tr>
+    <tr>
+        <td>Frankreich</td>
+        <td>Unternehmen C</td>
+        <td>150.000</td>
+    </tr>
+    <tr>
+        <td>Türkei</td>
+        <td>Unternehmen D</td>
+        <td>210.000</td>
+    </tr>
+    <tr>
+        <td>Syrien</td>
+        <td>Unternehmen G</td>
+        <td>45.000</td>
+    </tr>
+    <tr>
+        <td>VAE (Dubai)</td>
+        <td>Unternehmen F</td>
+        <td>280.000</td>
+    </tr>
+</tbody>
+                </table>
+            </div>
+
+            <p><small>Hinweis: Alle Emissionsdaten sind fiktiv.</small></p>
+        </section>
+
+        <section id="klimaschutz">
+            <h2>Klimaschutz</h2>
+            <p>Durch erneuerbare Energien und einen geringeren
+            Energieverbrauch können CO₂-Emissionen reduziert werden.</p>
+        </section>
+
+        <section id="ueber-uns">
+            <h2>Über uns</h2>
+            <p>CO₂-Footprint ist ein Projekt zur transparenten
+            Darstellung von CO₂-Emissionen weltweit.</p>
+        </section>
+
+    </div>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 CO₂-Footprint</p>
+    <p>Rechtliche Hinweise</p>
+    <p>Diese Webseite wurde im Rahmen einer studentischen Fallstudie erstellt.</p>
+    <p>Alle dargestellten Emissionsdaten sind fiktiv.</p>
+    <p>Die Inhalte dienen ausschließlich Studienzwecken.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
